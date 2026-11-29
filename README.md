@@ -57,8 +57,8 @@ Progress is stored under `leyla-space-mission-v1` in the browser's local storage
 - Replace `assets/images/leyla-mammadli.jpeg` with an updated portrait if needed.
 - The About page hero uses `assets/images/about-hero-background.jpg`; the four “Getting to know Leyla” cards use `assets/images/about-cards-background.jpg` beneath a dark readability overlay. The “Outside the lab” card also includes the separate `assets/images/spiderman-outside-lab.jpg` image.
 - The four planet thumbnails are `assets/images/planet-origin.png`, `planet-code.png`, `planet-robotics.png`, and `planet-beyond.png`. The circular Earth icon uses `assets/images/earth-icon.jpg`, enlarged to crop away its surrounding space background.
-- Add verified project copy, Hour of Code screenshots, robotics photos, and additional activities where the current labeled placeholders appear.
-- Projects 2 and 3 include labeled video placeholders; replace each placeholder in `projects.html` with its project video embed when the video is ready. The Project 1 gate illustration is CSS artwork, and its demonstration is linked and embedded on the Projects page.
+- Add verified Hour of Code details and its video when they are ready; the Robotics video is linked and embedded on the Projects page.
+- Project 2 includes a labeled video placeholder. Project 1's Logic Gates demonstration and the supplied Robotics video are linked and embedded on the Projects page.
 - The page header icons and footer links lead to the GitHub repository at `https://github.com/leylammmdl09-ai/Liliya_peersonal_website`; the footer email link uses `leylammmdl09@gmail.com`.
 - Update the embedded YouTube video and its link in `projects.html` and the Origin clue in `scripts/game.js` if the project demonstration changes.
 
