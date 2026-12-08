@@ -1,9 +1,9 @@
 # AI Chat Export — Leyla.Space
 
-**Exported:** November 23, 2026 (updated)
-**Scope:** Conversation history available to this session.
+**Exported:** December 8, 2026 (updated)
+**Scope:** Original brief, recoverable conversation history, and follow-ups available to this session.
 
-> **History note:** Some earlier conversation was summarized or omitted before this export. Four messages were explicitly unavailable in the supplied context, and several early assistant responses are absent from the stored record. Those gaps are noted rather than reconstructed.
+> **History note:** Some earlier conversation was summarized or omitted before this export was refreshed. This file includes the original brief, follow-ups recoverable from the supplied history, and the later requests recorded below. It cannot reproduce the exact wording or responses for messages that were not available; those gaps are identified rather than invented.
 
 ## Conversation
 
@@ -287,6 +287,80 @@ in th every first pa ge where the user choose the avatar, increase the light o f
 
 Increased the rendered avatar artwork and brightness while leaving the avatar cards and image-frame dimensions unchanged. Reviewed this Markdown export against the conversation history available in the session and added this request. Some earlier messages remain unavailable in the supplied history and are called out in the export note.
 
+### User — Center the avatar characters
+
+no look at the characters section again, the closeness is fine but symmetrise them in the center of that frame
+
+### Assistant — Avatar alignment
+
+Adjusted the character artwork alignment within the existing avatar frames without changing the frames themselves.
+
+### User — Preserve the original game and audit against the SITE 1101 rubric
+
+The user explicitly said not to rebuild or redesign the space game, change its mechanics, mission progression, score, planet interactions, astronaut behavior, environment, characters, planets, animations, colors, or atmosphere, remove features, reorganize game files, or replace it with a generic portfolio. They required inspecting the architecture and dependencies before changes, identifying game and presentation files, and listing proposed file edits and reasons. Any improvement that changes the game itself should be paused for permission.
+
+The user requested a complete audit and improvement of the existing SITE 1101 portfolio against this rubric: Home/About about the student, Projects with at least Project 1 title/description/image, multiple genuine Git commits, no major design or missing-image issues, clean modular code, and bonus credit for a creative interactive resume/About experience. Required elements included the space game, personal Home introduction and profile photo, About education/qualifications/activities/interests, three distinct projects, navigation/footer/GitHub icon, README, and working GitHub Pages deployment.
+
+They asked for an audit of every HTML/CSS/JavaScript file, links, images, controls, design, responsiveness, project descriptions, and deployment. Project 2 and 3 media/details must remain clearly marked placeholders until supplied; no videos, screenshots, results, achievements, or technical details should be invented. The user asked for genuine improvements, responsive testing, accurate documentation, no fake commits, and a final report of improvements, rubric status, missing personal input, limitations, and submission steps.
+
+### Assistant — Audit findings and proposed scope
+
+Inspected the Home/game pages, About and Projects pages, shared scripts, stylesheet, assets, README, and repository history before editing. Identified `scripts/game.js` as the mission/scoring/planet/ship interaction logic, `scripts/app.js` as saved mission state and shared status, `index.html` as game markup, and `styles/site.css` as shared/game presentation. No game mechanics or visuals were changed.
+
+The local history contained five real commits. The workspace remote was `cute-characters`, while the linked public repository and GitHub Pages site were `Liliya_peersonal_website`; syncing local edits to that deployment repository is necessary to publish them. Existing local references and images checked successfully. Project 1 had a CSS circuit illustration and a video link/embed, not a verified photo of the actual circuit. About lacked institution-specific qualifications and activities, so none were invented.
+
+The assistant proposed a small Home intro/photo presentation change and the user declined it. The approved work was limited to Projects/README and related page styling.
+
+### User — Remove project artwork and add the Robotics video
+
+First delete the images on top of each project, such as the picture that says “INPUT — XOR — LED” and all others. Then add this video to Robotics Project 3: <https://youtu.be/EpHvBqqY4OQ?si=ZRIK-lYmKkISTK37>.
+
+### Assistant — Project artwork and Robotics video
+
+Removed the artwork headers from all four project cards and added the supplied Robotics video as an embed and direct YouTube link. Updated the README and checked the project page at desktop, tablet, and phone viewport widths. The embedded YouTube player showed Error 153 in the local browser; the direct link was present.
+
+### User — Remove “Beyond the projects” and project photo placeholders
+
+delete the beyond the projects part in the bottom, delete the photo's part in project 3 and 2
+
+### Assistant — Project placeholders removed
+
+Removed the “Beyond the projects” card and photo placeholders from Projects 2 and 3. Kept project descriptions, the Project 2 video-coming-soon placeholder, and the Robotics video. Browser checks at desktop, tablet, and phone widths found no horizontal overflow and retained the three project cards.
+
+### User — Remove the Projects hero sentence
+
+delete the "A collection of experiments at the intersection of code, circuits, and curiosity. Some project records are still on their way back from orbit." part in projects part.
+
+### Assistant — Projects hero copy
+
+Removed the requested sentence from the Projects hero.
+
+### User — Remove Project 1 component list and the hero decoration
+
+on project page delete "**Components:** breadboard, power supply, PN2222 transistors, resistors, LEDs, pushbuttons, and jumper wires." from project 1. From bot projects and about pages in the very first section there's "aoe!" word on the background delete it
+
+### Assistant — Project copy and hero decoration
+
+Removed the Project 1 component sentence and the decorative star from the Projects and About hero backgrounds. The About introduction and layout remained intact.
+
+### User — Add the Hour of Code video
+
+<https://www.youtube.com/watch?v=XfaqX0aITNU> add this to project 2 (hour of code)
+
+### Assistant — Hour of Code video
+
+Added the supplied video to Project 2 as an embedded YouTube player and a direct watch link, and updated the README. The embed markup uses video ID `XfaqX0aITNU`; browser validation of YouTube playback is subject to YouTube/embed availability.
+
+### User — Refresh the chat export, clarify README, and check controls across devices
+
+make sure everything is in the ai chat and also readme is clear. chech if all the commands work on a telephone and tablet and computer at the same way
+
+### Assistant — Documentation and responsive control checks
+
+Clarified the README with separate computer and touch-device instructions, local server guidance for testing on a phone/tablet over trusted Wi-Fi, the non-syncing per-browser progress note, and the actual game control options. Added the recoverable later conversation to this Markdown export and updated the history limitation notice.
+
+Browser tests at 1440×900, 768×1024, and 390×844 verified that the directional pad moved the ship and planet buttons opened clues, with no horizontal overflow. Computer checks also verified arrow-key movement and mouse dragging. The Home, About, and Projects pages had no horizontal overflow or broken local images at the tested sizes. Test progress was restored afterwards. These are responsive browser viewport/input checks, not hands-on tests on physical phones or tablets. Keyboard arrows are an additional computer option; phones and tablets use touch and the on-screen flight pad.
+
 ## Project summary
 
 - Built a modular static portfolio with a space-mission game, astronaut avatars, briefing note, four planets, score tracking, About and Projects pages, navigation, and footer contact links.
@@ -297,7 +371,9 @@ Increased the rendered avatar artwork and brightness while leaving the avatar ca
 - GitHub header and footer links point to `https://github.com/leylammmdl09-ai/Liliya_peersonal_website`.
 - Cyber-Core now has six categories: Digital Logic (3 stars), Circuits (3), Coding (2), Systems (3), Languages (3.5), and Troubleshooting (3.5).
 - The avatar selector images are enlarged and brightened inside their existing image frames; the avatar cards and frames retain their previous dimensions.
+- The Projects page no longer has the decorative artwork headers, “Beyond the projects” card, Project 1 component sentence, or the About/Projects hero star. The Project 1, Hour of Code, and Robotics videos are linked and embedded; Project 2/3 photo placeholders were removed.
+- README local-run, device input, and per-browser progress instructions were clarified. Responsive browser checks were run at computer, tablet, and phone viewport dimensions; physical-device testing was not performed.
 
 ---
 
-*This Markdown export includes the conversation content available to this session. Some early assistant responses and four earlier user messages were unavailable in the supplied history.*
+*This export includes the original brief and all conversation text recoverable in the supplied context, plus the later requests recorded above. Earlier messages that were summarized or unavailable cannot be reconstructed as a complete verbatim transcript.*
