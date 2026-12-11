@@ -68,13 +68,17 @@
     var welcomeModal = byId("welcome-modal");
     var clueModal = byId("clue-modal");
     var victoryModal = byId("victory-modal");
+    var intro = byId("home-intro");
     var bridge = byId("bridge-screen");
     var map = byId("map-screen");
     if (!avatarModal || !bridge || !map || !window.MissionState) return;
 
     var state = window.MissionState.get();
     var returnToBriefing = new URLSearchParams(window.location.search).get("briefing") === "1";
-    if (!state.avatar) openDialog(avatarModal);
+    var deferAvatarSelection = intro && !state.avatar && !state.started && !returnToBriefing;
+    var pendingMissionStart = false;
+    if (intro) intro.hidden = state.started && !returnToBriefing;
+    if (!state.avatar && !deferAvatarSelection) openDialog(avatarModal);
     bridge.hidden = state.started && !returnToBriefing;
     map.hidden = !bridge.hidden;
     updateMap();
@@ -240,10 +244,14 @@
       if (!selected) return;
       window.MissionState.setAvatar(selected.dataset.avatar);
       closeDialog(avatarModal);
+      if (pendingMissionStart) {
+        pendingMissionStart = false;
+        startMission();
+      }
     });
 
     byId("open-welcome").addEventListener("click", function () { openDialog(welcomeModal); });
-    byId("begin-mission").addEventListener("click", function () {
+    function startMission() {
       window.MissionState.start();
       if (returnToBriefing) {
         var currentUrl = new URL(window.location.href);
@@ -251,12 +259,23 @@
         window.history.replaceState(null, "", currentUrl.pathname + currentUrl.search + currentUrl.hash);
       }
       closeDialog(welcomeModal);
+      if (intro) intro.hidden = true;
       bridge.hidden = true;
       map.hidden = false;
       positionShip();
       rememberPlanetUnderShip();
       updateMap();
       if (window.MissionState.get().unlocked) startAutomaticLanding();
+    }
+
+    byId("begin-mission").addEventListener("click", function () {
+      if (!window.MissionState.get().avatar) {
+        pendingMissionStart = true;
+        closeDialog(welcomeModal);
+        openDialog(avatarModal);
+        return;
+      }
+      startMission();
     });
 
     function openPlanetClue(trigger) {
@@ -393,6 +412,7 @@
       [welcomeModal, clueModal, victoryModal].forEach(closeDialog);
       map.hidden = true;
       bridge.hidden = false;
+      if (intro) intro.hidden = false;
       shipPosition = null;
       currentPlanetContact = null;
       victoryShown = false;
