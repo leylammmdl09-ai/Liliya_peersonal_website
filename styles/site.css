@@ -222,6 +222,10 @@ h1, h2, p { margin-top: 0; }
 .project-grid { grid-template-columns: repeat(2, 1fr); }
 .project-card { padding: 0; overflow: hidden; }
 .project-body { padding: 22px; }
+.project-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 15px; }
+.project-gallery figure { min-width: 0; margin: 0; }
+.project-gallery img { display: block; width: 100%; aspect-ratio: 3 / 4; border: 1px solid var(--line); border-radius: 4px; background: rgba(5, 12, 24, .65); object-fit: cover; }
+.project-gallery figcaption { margin-top: 6px; color: #a0a1b8; font-size: 10px; line-height: 1.4; }
 .project-label { display: block; margin-bottom: 9px; color: var(--violet); font: 8px var(--mono); letter-spacing: .12em; }
 .project-body h3 { font-size: 20px; }
 .project-body p { min-height: 67px; }
